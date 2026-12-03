@@ -1,6 +1,6 @@
 # Gestão de Negócios — Entrega Final v1.0.0 (Capítulos 1 a 16)
 
-[![CI — Build, Testes e Cobertura](https://github.com/nerdclassical/GestaodeNegocios/actions/workflows/ci.yml/badge.svg)](https://github.com/nerdclassical/GestaodeNegocios/actions/workflows/ci.yml)
+[![CI — Build, Testes e Cobertura](https://github.com/nerdclassical/GestaodeNegocios/actions/workflows/ci.yml/badge.svg)](https://github.com/nerdclassical/GestaodeNegocios/actions/workflows/ci.yml), endereço público no render: (https://gestaodenegocios.onrender.com).
 
 Sistema web completo desenvolvido na disciplina de **Engenharia de Software (UFT)** para apoiar pequenos negócios no controle de produtos, estoque, vendas à vista, descontos por alçada e histórico rastreável.
 
