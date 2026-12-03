@@ -1,6 +1,6 @@
 # Gestão de Negócios — Entrega Final v1.0.0 (Capítulos 1 a 16)
 
-[![CI — Build, Testes e Cobertura](https://github.com/nerdclassical/GestaodeNegocios/actions/workflows/ci.yml/badge.svg)](https://github.com/nerdclassical/GestaodeNegocios/actions/workflows/ci.yml), endereço público no render: (https://gestaodenegocios.onrender.com).
+[![CI — Build, Testes e Cobertura](https://github.com/nerdclassical/GestaodeNegocios/actions/workflows/ci.yml/badge.svg)](https://github.com/nerdclassical/GestaodeNegocios/actions/workflows/ci.yml)
 
 Sistema web completo desenvolvido na disciplina de **Engenharia de Software (UFT)** para apoiar pequenos negócios no controle de produtos, estoque, vendas à vista, descontos por alçada e histórico rastreável.
 
@@ -10,7 +10,7 @@ Sistema web completo desenvolvido na disciplina de **Engenharia de Software (UFT
 
 ### Modo 1 — Online na Nuvem via GitHub Pages (Sem Instalar Nada)
 - Ative em **Settings → Pages → Branch: `main` / Folder: `/docs` → Save**.
-- Endereço público: **`https://nerdclassical.github.io/GestaodeNegocios/`** (versão interativa em `docs/index.html`).
+- Endereço público: **`https://nerdclassical.github.io/GestaodeNegocios/`** (versão interativa em `docs/index.html`). ** ( upado no render: `https://gestaodenegocios.onrender.com`**
 
 ### Modo 2 — Backend Java 21 + Spring Boot Local ou GitHub Codespaces (Zero Configuração com H2)
 ```bash
